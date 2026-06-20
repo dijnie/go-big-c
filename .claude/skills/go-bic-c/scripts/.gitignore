@@ -1,0 +1,4 @@
+.env
+.gobic-session.json
+*.local
+node_modules/

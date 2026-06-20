@@ -1,0 +1,11 @@
+{
+  "name": "go-bic-c-scripts",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Scripts for GO!/Big C (sieuthi-go.vn) product listing and ordering",
+  "type": "commonjs",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "products": "node get-products.js"
+  }
+}
